@@ -112,6 +112,32 @@ a:focus-visible {
   font-weight: 700;
 }
 
+.language-switch {
+  display: flex;
+  gap: 0.15rem;
+  padding: 0.2rem;
+  border: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 0.65rem;
+  line-height: 1;
+}
+
+.language-switch a {
+  min-width: 2rem;
+  padding: 0.38rem 0.35rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.language-switch a:hover {
+  color: var(--green);
+}
+
+.language-switch a[aria-current="page"] {
+  background: var(--green-dark);
+  color: white;
+}
+
 .header-link span,
 .text-link span {
   padding-left: 0.25rem;
@@ -588,12 +614,16 @@ a:focus-visible {
     width: min(100% - 40px, 620px);
   }
 
-  .site-header nav {
-    gap: 1rem;
+  .site-header nav a {
+    font-size: 0.68rem;
   }
 
-  .site-header nav a {
-    font-size: 0.73rem;
+  .site-header nav {
+    gap: 0.65rem;
+  }
+
+  .header-link {
+    font-size: 0.7rem;
   }
 
   .hero {
